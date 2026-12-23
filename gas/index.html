@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gasflaschen bestellen</title>
+<meta name="claude:search" content="Bestellseite für Gasflaschen mit Lieferung in Lorch: Kunden wählen Propan- oder CO2-Flaschen, Größe und Anzahl, geben Name, Adresse und Telefon ein und senden die Bestellung per WhatsApp; bezahlt wird bei Lieferung. Zweisprachig Deutsch und Arabisch, mit gezeichneten Flaschen in Rot und Stahlgrau. Ähnlich einem Lieferdienst-Bestellformular.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121416);--panel:light-dark(#f3f4f5,#1d2023);--line:light-dark(#dde0e3,#30353a);
+--ink:light-dark(#16191c,#ecedee);--mute:light-dark(#5a636b,#a2a9b0);
+--red:#b3121b;--redHi:light-dark(#b3121b,#ff5a5f);--steel:light-dark(#56636e,#9aa8b4);
+--wa:light-dark(#128c4a,#2fd27a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+:lang(ar) body,html[lang=ar] body{font-family:"IBM Plex Sans Arabic",Barlow,system-ui,sans-serif}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;border-radius:12px;min-height:44px;padding:0 16px;font-weight:700}
+:focus-visible{outline:3px solid var(--redHi);outline-offset:2px}
+.ltr{direction:ltr;unicode-bidi:isolate}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+header{background:var(--red);color:#fff}
+.nav{display:flex;align-items:center;gap:12px;padding:14px 0}
+.brand{font-weight:800;font-size:19px;flex:1;display:flex;align-items:center;gap:10px}
+.brand svg{width:28px;height:28px}
+.lang{background:rgba(255,255,255,.16);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:center;padding:18px 0 40px}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.05;margin:0 0 14px;font-weight:800}
+.hero p{font-size:19px;margin:0 0 20px;max-width:34ch;opacity:.95}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.facts li{background:rgba(255,255,255,.15);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+.art{display:flex;justify-content:center;align-items:flex-end;gap:4%;height:clamp(200px,34vw,320px)}
+.art svg{height:100%;width:auto}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.art{height:190px;order:-1}}
+main{padding:34px 0 60px}
+h2{font-size:clamp(26px,4vw,34px);line-height:1.1;margin:0 0 6px}
+.lead{color:var(--mute);margin:0 0 20px}
+.prods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-bottom:34px}
+.prod{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--bg)}
+.ph{display:flex;align-items:center;gap:14px;padding:16px 18px;color:#fff}
+.ph.propan{background:var(--red)}.ph.co2{background:#56636e}
+.ph svg{height:70px;width:auto;flex:none}
+.ph b{font-size:24px;display:block;line-height:1.1}
+.ph span{font-size:15px;opacity:.92}
+.sizes{list-style:none;margin:0;padding:6px 18px 12px}
+.sizes li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.sizes li:last-child{border:0}
+.sz{flex:1}
+.sz b{font-size:19px}.sz small{display:block;color:var(--mute);font-size:14px}
+.step{display:flex;align-items:center;gap:4px;background:var(--panel);border-radius:12px;padding:3px}
+.step button{width:44px;padding:0;background:var(--bg);color:var(--ink);font-size:22px;border:1px solid var(--line)}
+.step output{width:34px;text-align:center;font-weight:800;font-size:19px}
+.step.on{background:var(--red);}.step.on output{color:#fff}
+.order{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:820px){.order{grid-template-columns:1fr}}
+form{display:grid;gap:14px}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.c6{grid-column:span 6}.c4{grid-column:span 4}.c3{grid-column:span 3}.c2{grid-column:span 2}
+@media(max-width:520px){.c3{grid-column:span 6}}
+label{display:grid;gap:5px;font-size:15px;font-weight:600;color:var(--mute)}
+label.req::after{content:""}
+input,textarea{width:100%;font-size:16px;padding:11px 13px;border-radius:12px;border:1px solid var(--line);background:var(--bg);min-height:48px}
+textarea{min-height:76px;resize:vertical}
+input.de{direction:ltr;text-align:left}
+input[aria-invalid=true]{border-color:var(--redHi);box-shadow:0 0 0 1px var(--redHi)}
+.err{color:var(--redHi);font-weight:600;font-size:15px;min-height:1em;margin:0}
+.sum{background:var(--panel);border-radius:18px;padding:20px;position:sticky;top:16px;display:grid;gap:12px}
+.sum h3{margin:0;font-size:22px}
+.sum ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.sum li{display:flex;justify-content:space-between;gap:10px;font-size:17px}
+.sum li b{font-weight:800}
+.sum .none{color:var(--mute)}
+.pay{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);padding-top:12px;font-weight:600}
+.pay svg{width:26px;height:26px;flex:none;color:var(--wa)}
+.send{background:var(--wa);color:#fff;min-height:56px;font-size:19px;display:flex;align-items:center;justify-content:center;gap:10px;width:100%}
+.send svg{width:22px;height:22px}
+.fine{font-size:14px;color:var(--mute);margin:0}
+.done{border:2px solid var(--wa);border-radius:18px;padding:22px;display:grid;gap:14px;max-width:640px}
+.done h2{color:var(--wa)}
+.done pre{white-space:pre-wrap;background:var(--panel);border-radius:12px;padding:14px;margin:0;font:15px/1.5 Barlow,"IBM Plex Sans Arabic",sans-serif;direction:ltr;text-align:left}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.sec{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
+a.send{text-decoration:none}
+footer{background:var(--red);color:#fff;padding:22px 0;font-size:15px}
+footer p{margin:0}
+.sample{font-size:13px;opacity:.85;margin-top:6px}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="nav">
+   <div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-5 1-8.5z"/></svg><span data-t="brand"></span></div>
+   <button class="lang" id="langBtn"></button>
+  </div>
+  <div class="hero">
+   <div>
+    <h1 data-t="h1"></h1>
+    <p data-t="sub"></p>
+    <ul class="facts"><li data-t="f1"></li><li data-t="f2"></li><li data-t="f3"></li></ul>
+   </div>
+   <div class="art" aria-hidden="true" id="art"></div>
+  </div>
+ </div>
+</header>
+
+<main class="wrap">
+ <section id="shop">
+  <h2 data-t="h2a"></h2>
+  <p class="lead" data-t="leadA"></p>
+  <div class="prods" id="prods"></div>
+
+  <div class="order">
+   <form id="f" novalidate>
+    <div><h2 data-t="h2b"></h2><p class="lead" data-t="leadB" style="margin:0"></p></div>
+    <div class="grid">
+     <label class="c6"><span data-t="lName"></span><input id="cName" autocomplete="name" required></label>
+     <label class="c4">Straße<input id="cStreet" class="de" lang="de" autocomplete="address-line1" required></label>
+     <label class="c2">Hausnummer<input id="cHouse" class="de" lang="de" required></label>
+     <label class="c2">PLZ<input id="cPlz" class="de" lang="de" inputmode="numeric" maxlength="5" autocomplete="postal-code" required></label>
+     <label class="c4">Stadt<input id="cCity" class="de" lang="de" autocomplete="address-level2" required></label>
+     <label class="c6"><span data-t="lPhone"></span><input id="cPhone" class="de" type="tel" inputmode="tel" autocomplete="tel" placeholder="+49 …" required></label>
+     <label class="c6"><span data-t="lNote"></span><textarea id="cNote"></textarea></label>
+    </div>
+    <p class="err" id="err" role="alert"></p>
+   </form>
+
+   <aside class="sum">
+    <h3 data-t="sumH"></h3>
+    <ul id="sumList"></ul>
+    <div class="pay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg><span data-t="pay"></span></div>
+    <button class="send" type="submit" form="f" id="sendBtn"></button>
+    <p class="fine" data-t="fine"></p>
+   </aside>
+  </div>
+ </section>
+
+ <section id="thanks" hidden>
+  <div class="done">
+   <h2 data-t="thxH"></h2>
+   <p style="margin:0" data-t="thxP"></p>
+   <pre id="msgOut"></pre>
+   <div class="row">
+    <a class="send" id="waAgain" href="#" target="_blank" rel="noopener" style="width:auto;padding:0 20px"></a>
+    <button class="sec" id="copyBtn"></button>
+    <button class="sec" id="newBtn"></button>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap"><p data-t="foot"></p><p class="sample" data-t="sample"></p></div></footer>
+
+<script>
+{
+/* Set the shop's WhatsApp number here, digits with country code, e.g. '4917112345678'.
+   Empty: WhatsApp opens and the customer picks the chat. */
+const WA_NUMBER='';
+
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const T={
+de:{brand:'Gasflaschen-Lieferdienst Lorch',h1:'Gasflaschen bestellen, wir bringen sie vorbei',sub:'Propan für Grill, Heizstrahler und Camping. CO2 für Wassersprudler und Zapfanlage. Geliefert in Lorch und Umgebung.',
+ f1:'Bezahlung bei Lieferung',f2:'Propan & CO2',f3:'Lorch und Umgebung',
+ h2a:'1. Flaschen wählen',leadA:'Wählen Sie Gasart, Größe und Anzahl. Mehrere Sorten in einer Bestellung sind möglich.',
+ h2b:'2. Ihre Angaben',leadB:'Wohin sollen wir liefern?',lName:'Name',lPhone:'Telefon',lNote:'Hinweis zur Lieferung (optional)',
+ sumH:'Ihre Bestellung',none:'Noch keine Flasche gewählt.',pay:'Bezahlung bar bei Lieferung',send:'Per WhatsApp bestellen',
+ fine:'Ihre Bestellung wird als WhatsApp-Nachricht gesendet. Diese Seite speichert Ihre Daten nicht.',
+ eItems:'Bitte wählen Sie mindestens eine Flasche.',eFields:'Bitte füllen Sie die markierten Felder aus.',ePlz:'Bitte geben Sie eine 5-stellige PLZ ein.',
+ thxH:'Fast geschafft',thxP:'WhatsApp sollte sich mit Ihrer Bestellung geöffnet haben. Bitte tippen Sie dort auf Senden. Wir melden uns zur Bestätigung.',
+ again:'WhatsApp erneut öffnen',copy:'Text kopieren',copied:'Kopiert',newO:'Neue Bestellung',lang:'العربية',
+ foot:'Gasflaschen-Lieferdienst Lorch · Lieferung von Propan- und CO2-Flaschen · Bezahlung bei Lieferung',sample:'Flaschengrößen sind Beispiele und können angepasst werden.',
+ propan:'Propan',propanS:'Grill, Heizstrahler, Camping',co2:'CO2',co2S:'Wassersprudler, Zapfanlage, Aquarium',
+ sizes:{p5:'Kleine Flasche',p11:'Standard für Grill und Heizstrahler',p33:'Große Flasche',c425:'Zylinder für Wassersprudler',c2:'Zapfanlage, Aquarium',c10:'Große Flasche für Gastronomie'}},
+ar:{brand:'خدمة توصيل قناني الغاز، Lorch',h1:'اطلب قناني الغاز، ونحنا منوصلّك ياها',sub:'بروبان للشوي والدفايات والتخييم. وCO2 لأجهزة المي الفوّارة وماكينات البيرة. التوصيل بـ Lorch وحواليها.',
+ f1:'الدفع عند التوصيل',f2:'بروبان و CO2',f3:'Lorch وحواليها',
+ h2a:'١. اختار القناني',leadA:'اختار نوع الغاز والحجم والعدد. فيك تطلب أكتر من نوع بنفس الطلب.',
+ h2b:'٢. معلوماتك',leadB:'لوين بدنا نوصّل؟',lName:'الاسم',lPhone:'رقم التلفون',lNote:'ملاحظة للتوصيل (اختياري)',
+ sumH:'طلبك',none:'لسا ما اخترت ولا قنينة.',pay:'الدفع كاش عند التوصيل',send:'اطلب عبر واتساب',
+ fine:'طلبك بيتبعت كرسالة واتساب. هالصفحة ما بتحفظ معلوماتك.',
+ eItems:'اختار قنينة وحدة عالأقل.',eFields:'عبّي الخانات المعلّمة بالأحمر.',ePlz:'الـ PLZ لازم تكون ٥ أرقام.',
+ thxH:'خلصنا تقريباً',thxP:'لازم يكون انفتح واتساب ومعه طلبك. اضغط هناك على إرسال، ومنرجع منتواصل معك لنأكّد.',
+ again:'افتح واتساب مرة تانية',copy:'انسخ النص',copied:'انتسخ',newO:'طلب جديد',lang:'Deutsch',
+ foot:'خدمة توصيل قناني الغاز، Lorch · توصيل قناني بروبان و CO2 · الدفع عند التوصيل',sample:'أحجام القناني أمثلة وبتقدر تتغيّر.',
+ propan:'بروبان',propanS:'شوي، دفايات، تخييم',co2:'CO2',co2S:'مي فوّارة، ماكينة بيرة، أكواريوم',
+ sizes:{p5:'قنينة صغيرة',p11:'الحجم العادي للشوي والدفايات',p33:'قنينة كبيرة',c425:'أسطوانة لجهاز المي الفوّارة',c2:'ماكينة بيرة، أكواريوم',c10:'قنينة كبيرة للمطاعم'}}
+};
+const PRODUCTS=[
+ {k:'propan',de:'Propan',sizes:[['p5','5 kg'],['p11','11 kg'],['p33','33 kg']]},
+ {k:'co2',de:'CO2',sizes:[['c425','425 g'],['c2','2 kg'],['c10','10 kg']]}
+];
+const bottle=(fill,h,cap='#2b2f33',label,lc='#fff')=>`<svg viewBox="0 0 60 ${h}" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="2" width="20" height="10" rx="3" fill="${cap}"/><rect x="14" y="10" width="32" height="10" rx="4" fill="${cap}" opacity=".85"/><rect x="4" y="18" width="52" height="${h-22}" rx="22" fill="${fill}"/><rect x="10" y="26" width="7" height="${h-44}" rx="3.5" fill="#fff" opacity=".25"/>${label?`<text x="30" y="${h/2+12}" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="800" font-size="13" fill="${lc}">${label}</text>`:''}</svg>`;
+$('art').innerHTML=bottle('#e8e2d8',150,'#5a5f63','PROPAN','#b3121b').replace('<svg','<svg style="height:100%"')+bottle('#8a98a4',190,'#2b2f33','CO2')+bottle('#f1ece4',120,'#5a5f63');
+
+let lang='de';try{lang=localStorage.getItem('gas.lang')||'de'}catch(e){}
+let qty={};const t=k=>T[lang][k];
+
+const fullName=(p,s)=>`${p.de} ${s[1]}`;
+const items=()=>PRODUCTS.flatMap(p=>p.sizes.filter(s=>qty[s[0]]>0).map(s=>[qty[s[0]],fullName(p,s)]));
+
+const drawProds=()=>{
+ $('prods').innerHTML=PRODUCTS.map(p=>`<article class="prod"><div class="ph ${p.k}">${bottle(p.k==='propan'?'#f2ede6':'#c9d1d7',110,'#2b2f33')}<div><b>${esc(t(p.k))}</b><span>${esc(t(p.k+'S'))}</span></div></div>
+ <ul class="sizes">${p.sizes.map(s=>`<li><div class="sz"><b class="ltr">${s[1]}</b><small>${esc(T[lang].sizes[s[0]])}</small></div>
+ <div class="step${qty[s[0]]?' on':''}" data-s="${s[0]}"><button type="button" data-d="-1" aria-label="−">−</button><output aria-live="polite">${qty[s[0]]||0}</output><button type="button" data-d="1" aria-label="+">+</button></div></li>`).join('')}</ul></article>`).join('');
+};
+const drawSum=()=>{
+ const it=items();
+ $('sumList').innerHTML=it.length?it.map(([n,name])=>`<li><span class="ltr">${esc(name)}</span><b class="ltr">${n}×</b></li>`).join(''):`<li class="none">${esc(t('none'))}</li>`;
+};
+const applyLang=()=>{
+ const r=document.documentElement;r.lang=lang;r.dir=lang==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
+ $('langBtn').textContent=t('lang');
+ $('sendBtn').innerHTML=WA_ICON+`<span>${esc(t('send'))}</span>`;
+ $('waAgain').innerHTML=WA_ICON+`<span>${esc(t('again'))}</span>`;
+ $('copyBtn').textContent=t('copy');$('newBtn').textContent=t('newO');
+ drawProds();drawSum();
+};
+const WA_ICON='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.4-.3z"/></svg>';
+
+$('prods').addEventListener('click',e=>{
+ const b=e.target.closest('[data-d]');if(!b)return;
+ const s=b.closest('[data-s]').dataset.s;qty[s]=Math.max(0,Math.min(20,(qty[s]||0)+ +b.dataset.d));
+ const st=b.closest('.step');st.querySelector('output').textContent=qty[s];st.classList.toggle('on',qty[s]>0);
+ drawSum();$('err').textContent='';snap();
+});
+$('langBtn').onclick=()=>{lang=lang==='de'?'ar':'de';try{localStorage.setItem('gas.lang',lang)}catch(e){}applyLang()};
+
+const REQ=['cName','cStreet','cHouse','cPlz','cCity','cPhone'];
+const val=i=>$(i).value.trim();
+const message=()=>[
+ 'Neue Gasbestellung',
+ `Name: ${val('cName')}`,
+ `Straße: ${val('cStreet')}`,
+ `Hausnummer: ${val('cHouse')}`,
+ `PLZ: ${val('cPlz')}`,
+ `Stadt: ${val('cCity')}`,
+ `Telefon: ${val('cPhone')}`,
+ `Bestellung: ${items().map(([n,name])=>`${n}× ${name}`).join(', ')}`,
+ ...(val('cNote')?[`Hinweis: ${val('cNote').replace(/\s*\n\s*/g,' ')}`]:[]),
+ 'Zahlung: bar bei Lieferung',
+ '#GASBESTELLUNG'
+].join('\n');
+const waUrl=m=>`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(m)}`;
+
+$('f').addEventListener('submit',e=>{
+ e.preventDefault();
+ let bad=null;REQ.forEach(i=>{const b=!val(i);$(i).setAttribute('aria-invalid',b);if(b&&!bad)bad=i});
+ if(!items().length){$('err').textContent=t('eItems');$('prods').scrollIntoView({behavior:'smooth'});return}
+ if(bad){$('err').textContent=t('eFields');$(bad).focus();return}
+ if(!/^\d{5}$/.test(val('cPlz'))){$('cPlz').setAttribute('aria-invalid',true);$('err').textContent=t('ePlz');$('cPlz').focus();return}
+ $('err').textContent='';
+ const m=message();
+ $('msgOut').textContent=m;$('waAgain').href=waUrl(m);
+ const a=document.createElement('a');a.href=waUrl(m);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+ $('shop').hidden=true;$('thanks').hidden=false;scrollTo({top:$('thanks').offsetTop-20});snap();
+});
+$('f').addEventListener('input',e=>{if(e.target.getAttribute('aria-invalid')==='true'&&e.target.value.trim())e.target.setAttribute('aria-invalid',false);snap()});
+$('copyBtn').onclick=async()=>{try{await navigator.clipboard.writeText($('msgOut').textContent);$('copyBtn').textContent=t('copied')}catch(e){const r=document.createRange();r.selectNodeContents($('msgOut'));getSelection().removeAllRanges();getSelection().addRange(r)}};
+$('newBtn').onclick=()=>{qty={};$('cNote').value='';applyLang();$('thanks').hidden=true;$('shop').hidden=false;scrollTo({top:0});snap()};
+
+/* keep choices and typed details across a page reload */
+const FIELDS=[...REQ,'cNote'];
+const snap=()=>window.claude?.hot?.snapshot?.(()=>({qty,lang,f:Object.fromEntries(FIELDS.map(i=>[i,$(i).value])),done:!$('thanks').hidden,msg:$('msgOut').textContent}));
+const start=d=>{
+ if(d&&d.f){qty=d.qty||{};lang=d.lang||lang;FIELDS.forEach(i=>$(i).value=d.f[i]??'');
+  if(d.done){$('msgOut').textContent=d.msg||'';$('waAgain').href=waUrl(d.msg||'');$('shop').hidden=true;$('thanks').hidden=false}}
+ applyLang();
+};
+applyLang();
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
